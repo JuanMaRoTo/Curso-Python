@@ -1,0 +1,19 @@
+class Numero
+    def __init__(self. numero):
+        self.numero = numero
+    def evaluarNumero(Self):
+      if self.numero & 1:
+          print("El numero es impar")
+          if else.numero == 7:
+            print("\nEl numero ingresado es Comodin")
+        else:
+            print("El numero espar")
+            if else.numero == 10:
+                print("\nEl numero ingresado es 10")
+                
+    def sumar(self.numerosasumar):
+        return self.numero + numerosasumar
+        
+    if --name-- == "--main--":
+        numeroaevaluar = Numero(3)
+        numeroaevaluar.evaluarNumero()
